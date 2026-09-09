@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearNow — Internet Radio Player | Support</title>
+<meta name="description" content="HearNow is a fast internet radio player for iPhone, iPad and Android, with CarPlay, live track titles and album artwork. Support, FAQ and contact.">
+<link rel="icon" href="assets/icon.png">
+<style>
+  :root{
+    --bg:#190724; --bg-2:#26003a; --panel:#2d0649; --line:#4a2456;
+    --text:#ebcfff; --muted:#b79bd0; --accent:#962bd4; --accent-2:#d600aa;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:#e0a6ff}
+  a:hover{color:#fff}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{
+    background:linear-gradient(180deg,var(--bg-2),var(--bg));
+    border-bottom:1px solid var(--line); padding:56px 0 44px; text-align:center;
+  }
+  header img.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  h1{margin:20px 0 6px;font-size:2.3rem;letter-spacing:-.5px}
+  .tagline{margin:0;color:var(--muted);font-size:1.1rem}
+  .badges{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .badge{
+    border:1px solid var(--line); border-radius:999px; padding:6px 14px;
+    font-size:.85rem; color:var(--muted); background:rgba(255,255,255,.03);
+  }
+  section{padding:44px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  h2{font-size:1.4rem;margin:0 0 18px;letter-spacing:-.2px}
+  h3{font-size:1.02rem;margin:22px 0 6px}
+  .features{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));padding:0;margin:0;list-style:none}
+  .features li{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:16px 18px;
+  }
+  .features b{display:block;margin-bottom:4px}
+  .features span{color:var(--muted);font-size:.94rem}
+  .shots{display:flex;gap:18px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+  .shots figure{margin:0;flex:0 0 232px;scroll-snap-align:start}
+  .shots img{width:100%;border-radius:18px;border:1px solid var(--line);display:block}
+  .shots figcaption{color:var(--muted);font-size:.85rem;margin-top:8px;text-align:center}
+  .faq dt{font-weight:600;margin-top:18px}
+  .faq dd{margin:4px 0 0;color:var(--muted)}
+  .contact{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 24px;
+  }
+  .contact p{margin:6px 0}
+  .mail{font-size:1.15rem;font-weight:600}
+  footer{padding:30px 0 50px;color:var(--muted);font-size:.88rem;text-align:center}
+  footer a{color:var(--muted)}
+  @media (max-width:520px){h1{font-size:1.9rem}.shots figure{flex-basis:200px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img class="icon" src="assets/icon.png" alt="HearNow app icon">
+    <h1>HearNow</h1>
+    <p class="tagline">A fast, no-nonsense internet radio player.</p>
+    <div class="badges">
+      <span class="badge">iPhone &amp; iPad</span>
+      <span class="badge">CarPlay</span>
+      <span class="badge">Android &amp; Android Auto</span>
+      <span class="badge">No ads · No accounts · No tracking</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>What it is</h2>
+  <p>
+    HearNow keeps your favourite radio stations in one list. Tap once and listen — at home,
+    on a walk or in the car. It shows the artist and track title broadcast by the station,
+    finds the album artwork, and keeps playing in the background with full lock-screen and
+    CarPlay controls.
+  </p>
+  <p>
+    There is no account to create, no advertising, and no analytics. Your station list and
+    settings never leave your device.
+  </p>
+</section>
+
+<section id="features">
+  <h2>Features</h2>
+  <ul class="features">
+    <li><b>Live streams</b><span>MP3 and AAC over HTTP and HTTPS.</span></li>
+    <li><b>Now playing</b><span>Artist and track title from ICY metadata, with album artwork fetched automatically.</span></li>
+    <li><b>Correct spelling</b><span>Stations broadcast titles in all sorts of encodings; HearNow works out the right one, so Polish, Czech and Hungarian characters appear as they should.</span></li>
+    <li><b>CarPlay &amp; Android Auto</b><span>Your whole station list on the car screen, with the controls where you expect them.</span></li>
+    <li><b>Background playback</b><span>Lock screen, Control Centre, Bluetooth and headphone buttons.</span></li>
+    <li><b>Tens of thousands of stations</b><span>Search the community-run Radio Browser directory by name, country, language or topic.</span></li>
+    <li><b>Your list, your order</b><span>Add, remove and reorder stations, or type a stream address by hand.</span></li>
+    <li><b>Built for weak signal</b><span>Retries quietly when the connection drops, and stops cleanly instead of hanging.</span></li>
+  </ul>
+</section>
+
+<section id="screenshots">
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><img src="assets/shot-player.png" alt="Player screen with album artwork and track title"><figcaption>Player</figcaption></figure>
+    <figure><img src="assets/shot-list.png" alt="Station list with mini player"><figcaption>Station list</figcaption></figure>
+    <figure><img src="assets/shot-search.png" alt="Searching the station directory"><figcaption>Search</figcaption></figure>
+  </div>
+</section>
+
+<section id="support">
+  <h2>Support</h2>
+  <div class="contact">
+    <p>Questions, bug reports and station requests are welcome. Email is the fastest way to reach the developer:</p>
+    <p class="mail"><a href="mailto:multivision75@gmail.com?subject=HearNow%20support">multivision75@gmail.com</a></p>
+    <p style="color:var(--muted);font-size:.92rem">
+      Replies usually arrive within a few days. When reporting a problem, it helps to include
+      your device and OS version, the app version (Settings → About) and the station involved.
+    </p>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+  <dl class="faq">
+    <dt>A station will not play. What now?</dt>
+    <dd>Radio streams are run by the stations themselves and go offline from time to time.
+      Try the station in a browser: if it does not play there either, the stream is down or its
+      address has changed. Some directory entries point at stale addresses — searching for the
+      station again often turns up a working one.</dd>
+
+    <dt>No track title or artwork is shown.</dt>
+    <dd>Not every station broadcasts ICY metadata, and artwork is only found when the track can
+      be matched in the Apple Music catalogue. Also check that <em>Fetch title and cover art</em>
+      is enabled in Settings.</dd>
+
+    <dt>Playback stops after a while in the background.</dt>
+    <dd>Losing mobile signal stops playback on purpose rather than leaving a silent, stuck
+      player. Press play again once you have signal. On Android, make sure the system has not
+      restricted the app's battery usage.</dd>
+
+    <dt>How do I add a station that is not in the directory?</dt>
+    <dd>Open <em>Edit stations</em> and enter the stream address directly. Any direct MP3 or AAC
+      stream URL will do.</dd>
+
+    <dt>Does HearNow collect any data about me?</dt>
+    <dd>No. There are no accounts, no ads and no analytics. See the
+      <a href="privacy.html">privacy policy</a> for the full details, including which third-party
+      services the app contacts to play a stream.</dd>
+
+    <dt>Can I record streams?</dt>
+    <dd>No. HearNow plays live streams only.</dd>
+  </dl>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>
+    HearNow — developed by Krzysztof Leszczyński ·
+    <a href="mailto:multivision75@gmail.com">multivision75@gmail.com</a> ·
+    <a href="privacy.html">Privacy policy</a>
+  </p>
+  <p>© 2026 Krzysztof Leszczyński. Apple, iPhone, iPad and CarPlay are trademarks of Apple Inc.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearNow — Privacy Policy</title>
+<meta name="description" content="HearNow privacy policy: the app collects no personal data, has no accounts, no ads and no tracking.">
+<link rel="icon" href="assets/icon.png">
+<style>
+  :root{
+    --bg:#190724; --bg-2:#26003a; --panel:#2d0649; --line:#4a2456;
+    --text:#ebcfff; --muted:#b79bd0;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:#e0a6ff}
+  a:hover{color:#fff}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(180deg,var(--bg-2),var(--bg));border-bottom:1px solid var(--line);padding:34px 0}
+  header .wrap{display:flex;align-items:center;gap:14px}
+  header img{width:48px;height:48px;border-radius:12px}
+  header h1{font-size:1.5rem;margin:0}
+  header p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .langs{margin:26px 0 0;color:var(--muted);font-size:.92rem}
+  main{padding:10px 0 40px}
+  h2{font-size:1.45rem;margin:44px 0 6px;padding-top:24px;border-top:1px solid var(--line)}
+  h2:first-of-type{border-top:0;padding-top:0;margin-top:26px}
+  h3{font-size:1.06rem;margin:26px 0 6px}
+  .meta{color:var(--muted);font-size:.93rem;margin:0 0 8px}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.93rem;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  th{background:var(--panel)}
+  code{background:var(--panel);padding:1px 6px;border-radius:5px;font-size:.9em}
+  ul{padding-left:20px}
+  footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);font-size:.88rem;text-align:center}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img src="assets/icon.png" alt="HearNow app icon">
+    <div>
+      <h1>HearNow — Privacy Policy</h1>
+      <p><a href="index.html">← Back to HearNow</a></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<p class="langs"><a href="#en">English</a> · <a href="#pl">Polska wersja poniżej</a></p>
+
+<h2 id="en">Privacy Policy (English)</h2>
+<p class="meta">
+  <strong>App:</strong> HearNow (<code>io.hearnow.radio</code>)<br>
+  <strong>Publisher:</strong> Krzysztof Leszczyński<br>
+  <strong>Contact:</strong> <a href="mailto:multivision75@gmail.com">multivision75@gmail.com</a><br>
+  <strong>Effective date:</strong> 23 July 2026 · <strong>Last updated:</strong> 23 July 2026
+</p>
+
+<h3>1. Summary</h3>
+<p>HearNow is an internet radio player. The app <strong>does not collect, store or transmit any
+personal data</strong> to the publisher. There are no user accounts, no sign-in, no ads, and no
+analytics or tracking SDKs. The publisher operates no server that the app sends data to.</p>
+
+<h3>2. Data stored on your device</h3>
+<p>All app data stays on your device and is never uploaded by HearNow:</p>
+<ul>
+  <li><strong>Station list</strong> (name, stream URL, logo) — <code>radios.json</code> in the app's private storage.</li>
+  <li><strong>App settings</strong> (startup view, metadata fetching, mini player) — stored in the system preference store.</li>
+  <li><strong>Diagnostic log</strong> (<code>hearnow.log</code>) — playback events and errors, no personal data, rotated at about 1 MB, kept locally and <strong>never uploaded</strong>.</li>
+</ul>
+<p>Uninstalling the app deletes all of the above.</p>
+
+<h3>3. Third-party network connections</h3>
+<p>The app connects to the following services. Any internet connection means the recipient can
+see your IP address and standard HTTP headers — this is inherent to networking, not data
+collected by HearNow.</p>
+<table>
+  <tr><th>Service</th><th>Purpose</th><th>What is sent</th></tr>
+  <tr><td>Radio station servers (URLs you add or pick from the directory)</td><td>Audio streaming and ICY metadata</td><td>Stream request, IP address</td></tr>
+  <tr><td>Radio Browser (<code>api.radio-browser.info</code>)</td><td>Searching the public station directory and reporting plays to its public station popularity counter</td><td>Your search term, the directory id of the station you play, IP address</td></tr>
+  <tr><td>iTunes Search API (<code>itunes.apple.com</code>)</td><td>Fetching album artwork for the current track</td><td>Track/artist text from ICY metadata, IP address</td></tr>
+</table>
+<p>Artwork lookups only happen when metadata fetching is enabled in settings; you can turn it off at any time.</p>
+<p>These services have their own privacy policies, over which the publisher has no control:
+<a href="https://api.radio-browser.info">Radio Browser</a> ·
+<a href="https://www.apple.com/legal/privacy/">Apple (iTunes Search API)</a>.</p>
+
+<h3>4. Permissions</h3>
+<p>Android: <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> (streaming and network-loss
+detection); <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>,
+<code>WAKE_LOCK</code> (background playback, lock screen, Android Auto). The app does
+<strong>not</strong> request location, contacts, microphone, camera, user files, or advertising
+identifiers.</p>
+
+<h3>5. Children</h3>
+<p>HearNow is not directed to children under 13 and knowingly collects no data from children.
+Station content comes from third-party broadcasters and is not controlled by the publisher.</p>
+
+<h3>6. Your rights</h3>
+<p>The publisher holds no personal data about you, so there is nothing to access, correct or
+delete on our side. You control all local data by clearing app data or uninstalling the app.</p>
+
+<h3>7. Changes</h3>
+<p>Updated versions will be published at this same URL with a new date.</p>
+
+<h3>8. Contact</h3>
+<p><a href="mailto:multivision75@gmail.com">multivision75@gmail.com</a></p>
+
+<h2 id="pl">Polityka prywatności (polski)</h2>
+<p class="meta">
+  <strong>Aplikacja:</strong> HearNow (<code>io.hearnow.radio</code>)<br>
+  <strong>Wydawca:</strong> Krzysztof Leszczyński<br>
+  <strong>Kontakt:</strong> <a href="mailto:multivision75@gmail.com">multivision75@gmail.com</a><br>
+  <strong>Data wejścia w życie:</strong> 23 lipca 2026 · <strong>Ostatnia aktualizacja:</strong> 23 lipca 2026
+</p>
+
+<h3>1. Podsumowanie</h3>
+<p>HearNow to odtwarzacz radia internetowego. Aplikacja <strong>nie zbiera, nie przechowuje ani
+nie przesyła danych osobowych</strong> na serwery wydawcy. Nie ma kont użytkownika, logowania,
+reklam ani narzędzi analitycznych czy śledzących. Wydawca nie prowadzi żadnego serwera, na
+który aplikacja mogłaby wysyłać dane.</p>
+
+<h3>2. Dane przechowywane na urządzeniu</h3>
+<p>Wszystkie dane aplikacji pozostają wyłącznie w pamięci urządzenia i nigdy go nie opuszczają
+za sprawą HearNow:</p>
+<ul>
+  <li><strong>Lista stacji radiowych</strong> (nazwa, adres strumienia, logo) — plik <code>radios.json</code> w prywatnym katalogu aplikacji.</li>
+  <li><strong>Ustawienia aplikacji</strong> — np. widok startowy, pobieranie metadanych, mini odtwarzacz — w standardowym magazynie preferencji systemu.</li>
+  <li><strong>Log diagnostyczny</strong> (<code>hearnow.log</code>) — techniczne zdarzenia odtwarzania i błędy, bez danych osobowych, rotowany po ok. 1 MB, zapisywany wyłącznie lokalnie i <strong>nigdzie nie wysyłany</strong>.</li>
+</ul>
+<p>Odinstalowanie aplikacji usuwa wszystkie powyższe dane.</p>
+
+<h3>3. Połączenia sieciowe z usługami zewnętrznymi</h3>
+<p>Do działania aplikacja łączy się z poniższymi usługami. Każde połączenie internetowe oznacza,
+że odbiorca widzi Twój adres IP oraz standardowe nagłówki HTTP — jest to nieodłączna cecha
+komunikacji sieciowej, a nie dane zbierane przez HearNow.</p>
+<table>
+  <tr><th>Usługa</th><th>Cel</th><th>Co jest wysyłane</th></tr>
+  <tr><td>Serwery stacji radiowych (adresy dodane przez Ciebie lub wybrane z katalogu)</td><td>Odtwarzanie strumienia audio i odbiór metadanych ICY</td><td>Żądanie strumienia, adres IP</td></tr>
+  <tr><td>Radio Browser (<code>api.radio-browser.info</code>)</td><td>Wyszukiwanie stacji w publicznym katalogu i zgłaszanie odsłuchów do publicznego licznika popularności stacji</td><td>Wpisana fraza wyszukiwania, identyfikator odtwarzanej stacji z katalogu, adres IP</td></tr>
+  <tr><td>iTunes Search API (<code>itunes.apple.com</code>)</td><td>Pobranie okładki albumu dla aktualnie granego utworu</td><td>Tytuł utworu/wykonawca z metadanych ICY, adres IP</td></tr>
+</table>
+<p>Zapytanie o okładkę wysyłane jest wyłącznie wtedy, gdy w ustawieniach włączone jest pobieranie
+metadanych — możesz tę funkcję wyłączyć w każdej chwili.</p>
+<p>Usługi te mają własne polityki prywatności, na które wydawca HearNow nie ma wpływu:
+<a href="https://api.radio-browser.info">Radio Browser</a> ·
+<a href="https://www.apple.com/legal/privacy/">Apple (iTunes Search API)</a>.</p>
+
+<h3>4. Uprawnienia</h3>
+<p>Android: <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — pobieranie strumienia audio
+i wykrywanie utraty sieci; <code>FOREGROUND_SERVICE</code>,
+<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code> — odtwarzanie w tle oraz
+obsługa ekranu blokady i Android Auto. Aplikacja <strong>nie prosi</strong> o dostęp do
+lokalizacji, kontaktów, mikrofonu, aparatu, plików użytkownika ani identyfikatorów reklamowych.</p>
+
+<h3>5. Dzieci</h3>
+<p>HearNow nie jest kierowana do dzieci poniżej 13. roku życia i nie zbiera świadomie żadnych
+danych od dzieci. Treść odtwarzanych stacji pochodzi od zewnętrznych nadawców i nie jest
+kontrolowana przez wydawcę.</p>
+
+<h3>6. Twoje prawa</h3>
+<p>Ponieważ wydawca nie przetwarza żadnych Twoich danych osobowych, nie posiada danych, które
+mógłby udostępnić, poprawić lub usunąć. Pełną kontrolę nad danymi lokalnymi masz Ty — możesz je
+skasować, czyszcząc dane aplikacji lub ją odinstalowując.</p>
+
+<h3>7. Zmiany polityki</h3>
+<p>W razie zmiany zasad zaktualizowana wersja zostanie opublikowana pod tym samym adresem wraz
+z nową datą aktualizacji.</p>
+
+<h3>8. Kontakt</h3>
+<p>Pytania dotyczące prywatności: <a href="mailto:multivision75@gmail.com">multivision75@gmail.com</a></p>
+
+</main>
+
+<footer class="wrap">
+  <p><a href="index.html">HearNow</a> · © 2026 Krzysztof Leszczyński</p>
+</footer>
+
+</body>
+</html>
